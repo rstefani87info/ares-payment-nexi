@@ -1,0 +1,5 @@
+{
+  "index": {
+    "nexiDatasourceConstructor": "Creates a new Nexi Datasource instance."
+  }
+}
